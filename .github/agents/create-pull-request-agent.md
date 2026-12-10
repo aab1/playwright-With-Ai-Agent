@@ -2,7 +2,7 @@
 name: Create Pull Request Agent
 description: This agent prepares and creates pull requests for explicitly requested workspace changes.
 model: auto (copilot)
-tools: ["*"]
+tools: ['*']
 ---
 
 ## Core requirements
